@@ -3,8 +3,8 @@
 End-to-end univariate time-series forecasting pipeline, interactive Streamlit rider shift simulator, and 2-page Power BI operations dashboard to forecast **daily Quick-Commerce dark store order volume** and optimize **8-hour delivery rider shift allocation**—balancing SLA breach penalties from under-staffing against idle rider payroll waste from over-staffing.
 
 ## 🔗 Live Demos
-- **Interactive Order & Rider Shift Planner (Streamlit):** [Launch Live App](https://streamlit.app)
-- **Executive Demand & Roster BI Dashboard (Power BI):** [View Live Dashboard](https://powerbi.com)
+- **Interactive Order & Rider Shift Planner (Streamlit):** [Launch Live App](https://quickcommerce-forecast.streamlit.app/)
+- **Executive Demand & Roster BI Dashboard (Power BI):** [View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDczOGQzMmMtYjk2ZS00ZWFkLThkZmItYWE4MTJiZDlkZTMyIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
 ---
 
